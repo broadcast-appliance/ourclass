@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Maestros</h1>
+<h1 align="center">OurClass</h1>
 
 <p align="center">
   <strong>Teach the students in the room and the ones at home, in the same class.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 Teaching a hybrid class usually means a video call, a slide viewer, a recorder and a chat, all open at once,
-while thirty people wait for you. Maestros puts them together. Pick the kind of class, share a link, and teach.
+while thirty people wait for you. OurClass puts them together. Pick the kind of class, share a link, and teach.
 
 ## What you can do
 
@@ -36,7 +36,7 @@ while thirty people wait for you. Maestros puts them together. Pick the kind of 
 ## Start from a class, not from a blank screen
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.png" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
 </p>
 
 | Template | When to use it |
@@ -52,7 +52,7 @@ your materials to the recording: prepare, test, attendance, teach, questions, fi
 Four themes change the whole look with one click: Playground, Chalkboard, Notebook and Night.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -65,12 +65,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/maestros.git
+git clone https://github.com/broadcast-appliance/ourclass.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../maestros/BASE)"
+git checkout "$(cat ../ourclass/BASE)"
 make deps
-make app VERSION_ARCHIVO=../maestros/version.json BUILD_DIR=build/maestros
+make app VERSION_ARCHIVO=../ourclass/version.json BUILD_DIR=build/ourclass
 ```
 
 These commands are for a Mac. The
@@ -86,7 +86,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Maestros is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurClass is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.

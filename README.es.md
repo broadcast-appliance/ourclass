@@ -1,6 +1,6 @@
 [English](README.md) · **Español**
 
-<h1 align="center">Broadcast Appliance Maestros</h1>
+<h1 align="center">OurClass</h1>
 
 <p align="center">
   <strong>Dales clase a los que están en el aula y a los que están en su casa, al mismo tiempo.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.png" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
 </p>
 
 Dar una clase híbrida suele ser tener abiertos a la vez una videollamada, un visor de láminas, un grabador y
-un chat, con treinta personas esperándote. Maestros los junta. Elegís el tipo de clase, pasás un enlace y das
+un chat, con treinta personas esperándote. OurClass los junta. Elegís el tipo de clase, pasás un enlace y das
 la clase.
 
 ## Qué podés hacer
@@ -37,7 +37,7 @@ la clase.
 ## Arrancá con una clase armada, no con una pantalla vacía
 
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.png" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
 </p>
 
 | Plantilla | Para cuándo |
@@ -54,7 +54,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Recreo, Pizarrón, Cuaderno y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.png" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
 </p>
 
 ## Probalo
@@ -67,12 +67,12 @@ Necesitás Windows 10 (1809) o posterior de 64 bits, o una Mac con Apple Silicon
 Con los dos repositorios uno al lado del otro:
 
 ```bash
-git clone https://github.com/broadcast-appliance/maestros.git
+git clone https://github.com/broadcast-appliance/ourclass.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../maestros/BASE)"
+git checkout "$(cat ../ourclass/BASE)"
 make deps
-make app VERSION_ARCHIVO=../maestros/version.json BUILD_DIR=build/maestros
+make app VERSION_ARCHIVO=../ourclass/version.json BUILD_DIR=build/ourclass
 ```
 
 Estos comandos son para Mac. La
@@ -88,7 +88,7 @@ herramientas hacen falta antes y los pasos para Windows.
 
 ## Cómo está hecho
 
-Maestros es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
+OurClass es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), un estudio
 libre de producción en vivo. Usa el mismo motor y muestra solo lo que hace falta para este trabajo. Este
 repositorio guarda los ajustes de la versión; el código del programa, y el lugar para avisar de problemas o
 colaborar, es el repositorio principal. Los archivos de acá se generan desde ahí, así que los cambios van allá.
