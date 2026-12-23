@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 Dar una clase híbrida suele ser tener abiertos a la vez una videollamada, un visor de láminas, un grabador y
@@ -34,11 +34,11 @@ la clase.
 - **Pedir lo que necesitás con tus palabras.** «Armá una clase de 40 minutos sobre la célula», «Preparame un
   repaso», «Mostrá otro ejemplo con una torta». El asistente incluido lo arma.
 
-## Arrancá con una clase armada, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con una clase armada, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -54,7 +54,7 @@ terminar.
 Cuatro temas cambian todo el aspecto con un clic: Recreo, Pizarrón, Cuaderno y Noche.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 ## Probalo
