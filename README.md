@@ -3,10 +3,17 @@
 La ventana del docente que da clase en el aula y a distancia.
 
 Es una versión de [Broadcast Appliance](https://github.com/blairq/broadcast-appliance): el mismo motor,
-con una ventana ordenada por pasos y solo lo que hace falta. Trae las plantillas de:
+con una ventana hecha para ese trabajo y solo lo que hace falta. Trae las plantillas de:
 
 - Clase híbrida
+- Clase grabada
+- Taller
 - Webinar o capacitación
+
+Temas para elegir con un toque: Recreo, Pizarrón, Cuaderno y Noche.
+
+Trae un asistente al que se le pide en palabras. La primera vez se elige con qué anda: Claude o
+Antigravity con la cuenta de cada persona o, en «Avanzado», OpenCode o una clave de API.
 
 ## Este repositorio
 
