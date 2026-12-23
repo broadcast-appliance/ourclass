@@ -65,12 +65,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/maestros.git
+git clone https://github.com/broadcast-appliance/ourclass.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../maestros/BASE)"
+git checkout "$(cat ../ourclass/BASE)"
 make deps
-make app VERSION_ARCHIVO=../maestros/version.json BUILD_DIR=build/maestros
+make app VERSION_ARCHIVO=../ourclass/version.json BUILD_DIR=build/ourclass
 ```
 
 These commands are for a Mac. The
